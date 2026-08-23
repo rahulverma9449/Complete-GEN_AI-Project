@@ -1,0 +1,10 @@
+ Python programming Introduction
+
+Python is a high-level, interpreter programming language known for its simplecity and readability.
+Python is a popular, high-level computer programming language created by Guido van Rossum in 1991. It is designed to be easy to read and write, using plain English-like words instead of complex symbols, making it great for beginners and experts alike. 
+
+What Python is Used For
+Artificial Intelligence and Machine Learning: Building smart systems, neural networks, and data tools.
+Web Development: Creating the back-end logic for websites and apps.
+Automation: Writing short scripts to do boring, repetitive tasks like renaming files or sorting data.
+Data Science: Analyzing large sets of numbers and drawing graphs.

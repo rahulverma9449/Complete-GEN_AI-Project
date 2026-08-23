@@ -1,0 +1,14 @@
+
+Machine learning is a subfield of artificial intelligence where computers use data and algorithms to learn patterns and make predictions without being explicitly programmed with hard rules. Instead of a human writing step-by-step instructions, the system trains on data to improve its performance autonomously over time. 
+
+
+How It Works
+Input Data: Feed large amounts of text, numbers, or images into an algorithm.
+Pattern Recognition: The computer finds hidden mathematical links and rules in the data.
+Model Training: Internal settings adjust continuously to lower the error rate.
+Prediction: The trained model handles new, unseen data to forecast outcomes or sort information. 
+
+Main Types
+Supervised Learning: Trains on labeled data where the correct answers are already known.
+Unsupervised Learning: Finds hidden structures or groups inside unlabeled data.
+Reinforcement Learning: Learns through trial and error using a system of rewards and penalties
