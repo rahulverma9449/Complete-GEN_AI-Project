@@ -1,0 +1,74 @@
+# LangChain
+langchain
+langchain-community
+langchain-core
+langchain-openai
+langchain-google-genai
+langchain-groq
+langchain-ollama
+langchain-chroma
+langchain-text-splitters
+langgraph
+
+# Environment and configuration
+python-dotenv
+pydantic
+pyyaml
+
+# Data manipulation
+numpy
+pandas
+scipy
+
+# Machine learning
+scikit-learn
+xgboost
+lightgbm
+
+# Deep learning and NLP
+torch
+transformers
+sentence-transformers
+datasets
+accelerate
+tiktoken
+
+# PDF and document processing
+pymupdf
+pypdf
+docx2txt
+python-docx
+openpyxl
+beautifulsoup4
+lxml
+unstructured
+
+# Vector databases
+chromadb
+faiss-cpu
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Notebooks
+jupyter
+ipykernel
+ipywidgets
+
+# APIs and web applications
+fastapi
+uvicorn
+streamlit
+gradio
+
+# HTTP and utilities
+requests
+httpx
+tenacity
+tqdm
+
+# Testing and formatting
+pytest
+ruff
